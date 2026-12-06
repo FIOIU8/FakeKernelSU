@@ -93,3 +93,24 @@ D  app/src/main/java/me/weishu/kernelsu/magica/MagicaService.java  # the Magisk-
 D  app/src/main/java/me/weishu/kernelsu/ui/KsuService.kt  # the service is backed by the native interface
 D  app/src/main/jniLibs/.gitignore  # no jniLibs
 D  app/src/main/proto/update_metadata.proto  # no protobuf: the fake build does not fetch update metadata
+
+# --- upstream changes adopted in the 2026-12-06 sync (3435170b) -------------
+# These files differ from the original import baseline because upstream
+# moved on and the fork merged those changes. They are declared so the
+# divergence guard keeps the fork's merge surface explicit.
+M  app/src/main/java/me/weishu/kernelsu/ui/component/rebootlistpopup/RebootListPopupMiuix.kt  # upstream reboot-list UI update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/screen/flash/FlashMaterial.kt  # upstream flashing-screen update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/screen/flash/FlashMiuix.kt  # upstream flashing-screen update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/screen/flash/FlashScreen.kt  # upstream flashing-screen update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/screen/flash/FlashUiState.kt  # upstream flashing-screen update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/screen/module/ModuleScreen.kt  # upstream module-screen update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/util/DownloadManager.kt  # upstream download-manager update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/util/DownloadService.kt  # upstream download-service update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/viewmodel/SuperUserViewModel.kt  # upstream superuser view-model update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/webui/WebUIScreen.kt  # upstream WebUI insets update adopted in sync
+M  app/src/main/java/me/weishu/kernelsu/ui/webui/WebUIState.kt  # upstream WebUI lifecycle update adopted in sync
+M  app/src/main/res/values/strings.xml  # upstream strings adopted in sync; fork strings stay in fake_strings.xml
+M  app/src/main/res/values-es/strings.xml  # upstream Spanish translations adopted in sync
+M  app/src/main/res/values-pt-rBR/strings.xml  # upstream Brazilian Portuguese translations adopted in sync
+M  app/src/main/res/values-zh-rCN/strings.xml  # upstream Simplified Chinese string adopted in sync
+M  app/src/main/res/xml/filepaths.xml  # upstream external Download path rule adopted for WebUI downloads

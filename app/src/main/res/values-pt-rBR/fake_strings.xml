@@ -1,45 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="module_preinit_no_space">preinit ignorado: espaço insuficiente em /metadata</string>
-    <string name="module_preinit_error">preinit ignorado: diretório de preinit inválido</string>
-    <string name="module_preinit_bootloop">preinit desativado após falhas de inicialização repetidas</string>
-    <string name="module_preinit_unsupported">preinit ignorado: não suportado pelo kernel atual</string>
-    <string name="script_run">Executar</string>
-    <string name="script_run_title">Executar script</string>
-    <string name="script_preparing">Verificando e extraindo…</string>
-    <string name="script_error_title">Não é possível executar este script</string>
-    <string name="script_error_unverified">Não foi possível verificar este download. Baixe-o novamente.</string>
-    <string name="script_error_verify_failed">Tamanho ou SHA-256 incorretos. O arquivo foi excluído, baixe-o novamente.</string>
-    <string name="script_error_not_oneshot">Este ZIP não é um script de execução única (module.prop não declara oneshot=true).</string>
-    <string name="script_error_id_mismatch">O id em module.prop não corresponde a esta entrada do registro.</string>
-    <string name="script_error_invalid_id">module.prop tem um id ausente ou inválido.</string>
-    <string name="script_error_missing_prop">module.prop está ausente.</string>
-    <string name="script_error_missing_action">action.sh está ausente.</string>
-    <string name="script_error_unsafe">O ZIP contém entradas inseguras (caminhos absolutos, \"..\", links simbólicos ou arquivos especiais).</string>
-    <string name="script_error_too_large">O ZIP é grande demais para extrair (limite: 64 MiB).</string>
-    <string name="script_error_corrupt">O ZIP está corrompido ou usa um formato não suportado.</string>
-    <string name="script_error_params">params.json é inválido: %s</string>
-    <string name="script_error_generic">Falha ao preparar o script: %s</string>
-    <string name="script_notice">Este script é executado uma vez com privilégios de root; nada é instalado. Revise o código-fonte antes de executá-lo.</string>
-    <string name="script_local_notice">Este ZIP é um script de execução única. Você pode executá-lo uma vez sem instalá-lo, ou instalá-lo como módulo mesmo assim.</string>
-    <string name="script_install_anyway">Instalar como módulo mesmo assim</string>
-    <string name="script_params">Parâmetros</string>
-    <string name="script_source">Código-fonte de action.sh</string>
-    <string name="script_source_truncated">(truncado)</string>
-    <string name="script_last_run">Última execução: %1$s, código de saída %2$d</string>
-    <string name="script_last_run_version">Última execução: %1$s (versionCode %2$d), código de saída %3$d</string>
-    <string name="script_never_run">Ainda não executado neste dispositivo</string>
-    <string name="script_run_confirm">Executar «%s» com privilégios de root agora?</string>
-    <string name="script_result_success">O script foi concluído com sucesso.</string>
-    <string name="script_result_not_applicable">Este script não é aplicável a este dispositivo (código de saída 2).</string>
-    <string name="script_result_failed">O script falhou com o código de saída %d.</string>
-    <string name="script_param_required">Este campo é obrigatório</string>
-    <string name="script_param_too_long">No máximo %d caracteres</string>
-    <string name="script_param_invalid_characters">Não são permitidas quebras de linha</string>
-    <string name="script_param_not_integer">Digite um número inteiro</string>
-    <string name="script_param_below_min">Deve ser no mínimo %d</string>
-    <string name="script_param_above_max">Deve ser no máximo %d</string>
-    <string name="script_param_invalid">Valor inválido</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <string name="fake_launcher_label_manager">Gerenciador KSU</string>
     <string name="fake_install_title">Instalar</string>
     <string name="fake_unsupported_action">Esta ação precisa de um kernel real e está desativada no FakeKernelSU</string>
